@@ -1,5 +1,5 @@
 export const colors=['#f16b9b','#d64a60','#b78aeb','#73c9f3','#efb54d','#f6a582','#53c9a4','#7047ae'];
-export const characters=[{skin:'#ffdbbc',hair:'#29232d',style:0},{skin:'#b77c58',hair:'#211921',style:1},{skin:'#e2ab80',hair:'#4c3025',style:2},{skin:'#f7d1a7',hair:'#b88748',style:3}];
+export const characters=[{skin:'#ffdbbc',hair:'#29232d',style:0},{skin:'#f7d1a7',hair:'#b88748',style:3},{skin:'#e2ab80',hair:'#4c3025',style:2},{skin:'#b77c58',hair:'#211921',style:1},{skin:'#d79c73',hair:'#633b38',style:4}];
 export const tools=['lipstick','blush','eyeshadow','glitter'];
 export function inside(tool,x,y){
  const ellipse=(cx,cy,rx,ry)=>((x-cx)/rx)**2+((y-cy)/ry)**2<=1;
